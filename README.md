@@ -1,5 +1,6 @@
 # Automated Wire Cutting System
 ### ESP32-Based Web-Controlled Cable Cutter
+**by Saish Aher**
 
 ---
 
@@ -275,6 +276,23 @@ Returns the HTML control page.
 
 ---
 
+## 📁 Documentation
+
+| File | Description |
+|------|-------------|
+| [`README.md`](README.md) | Project overview (this file) |
+| [`Documentation.md`](Documentation.md) | Full technical documentation — architecture, DFDs, results |
+| [`WIRING_DIAGRAM.md`](WIRING_DIAGRAM.md) | Complete wiring & circuit connections |
+| [`WEB_CONTROL_GUIDE.md`](WEB_CONTROL_GUIDE.md) | Web interface usage guide |
+| [`UPLOAD_INSTRUCTIONS.md`](UPLOAD_INSTRUCTIONS.md) | Firmware upload guide (PlatformIO & Arduino IDE) |
+| [`QUICKSTART_WEB.md`](QUICKSTART_WEB.md) | Quick start reference card |
+
+---
+
 ## 📄 License
 
 This project is provided for educational and personal use.
+
+---
+
+*— Saish Aher*
